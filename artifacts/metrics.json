@@ -1,0 +1,39 @@
+{
+  "model_type": "RandomForestClassifier",
+  "trained_at": "2026-12-18T16:52:59.543097+00:00",
+  "dataset_rows": 5200,
+  "train_rows": 3900,
+  "test_rows": 1300,
+  "num_features": 45,
+  "dropped_constant_columns": [
+    "shivering",
+    "asthma_history",
+    "high_cholesterol",
+    "diabetes",
+    "obesity"
+  ],
+  "num_classes": 11,
+  "classes": [
+    "Arthritis",
+    "Common Cold",
+    "Dengue",
+    "Eczema",
+    "Heart Attack",
+    "Heat Stroke",
+    "Influenza",
+    "Malaria",
+    "Migraine",
+    "Sinusitis",
+    "Stroke"
+  ],
+  "cv_5fold": {
+    "accuracy_mean": 0.961,
+    "accuracy_std": 0.0091,
+    "f1_macro_mean": 0.959
+  },
+  "test": {
+    "accuracy": 0.96,
+    "f1_macro": 0.9602,
+    "roc_auc_ovr_macro": 0.9997
+  }
+}
